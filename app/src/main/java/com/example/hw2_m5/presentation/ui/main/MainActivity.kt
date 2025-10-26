@@ -3,7 +3,7 @@ package com.example.hw2_m5.presentation.ui.main
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.example.hw2_m5.databinding.ActivityMainBinding
-import com.example.hw2_m5.presentation.ui.viewmodel.CounterViewModel
+import com.example.hw2_m5.presentation.ui.main.CounterViewModel
 import org.koin.androidx.viewmodel.ext.android.viewModel
 
 class MainActivity : AppCompatActivity() {

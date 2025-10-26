@@ -7,8 +7,7 @@ import com.example.hw2_m5.domain.usecase.DecrementUseCase
 import com.example.hw2_m5.domain.usecase.GetCountUseCase
 import com.example.hw2_m5.domain.usecase.IncrementUseCase
 import com.example.hw2_m5.domain.usecase.ResetUseCase
-import com.example.hw2_m5.presentation.ui.viewmodel.CounterViewModel
-import org.koin.core.module.dsl.viewModel
+import com.example.hw2_m5.presentation.ui.main.CounterViewModel
 import org.koin.core.module.dsl.viewModelOf
 import org.koin.dsl.module
 

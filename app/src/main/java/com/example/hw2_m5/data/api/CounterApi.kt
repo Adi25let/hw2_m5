@@ -5,21 +5,21 @@ import com.example.hw2_m5.data.model.CounterDto
 class CounterApi {
 
     private var count = 0
-    private var typeOfOperation = "INITIAL"
+    private var typeOfOperation = ""
 
     fun increment() {
         count++
-        typeOfOperation = "INCREMENT"
+        typeOfOperation = "increment"
     }
 
     fun decrement() {
         count--
-        typeOfOperation = "DECREMENT"
+        typeOfOperation = "decrement"
     }
 
     fun reset(): CounterDto {
         count = 0
-        typeOfOperation = "RESET"
+        typeOfOperation = "reset"
         return getCount()
     }
 
