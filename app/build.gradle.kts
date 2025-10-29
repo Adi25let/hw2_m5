@@ -52,4 +52,18 @@ dependencies {
 
     // Koin for Android
     implementation("io.insert-koin:koin-android:4.1.1")
+
+    // retrofit
+    implementation("com.squareup.retrofit2:retrofit:3.0.0")
+    implementation("com.squareup.retrofit2:converter-gson:3.0.0")
+
+    //okhttp
+    implementation(libs.okhttp.logging)
+
+    //Glide
+    implementation("com.github.bumptech.glide:glide:4.15.0")
+
+    //RecycleView
+    implementation("androidx.recyclerview:recyclerview:1.2.1")
+
 }

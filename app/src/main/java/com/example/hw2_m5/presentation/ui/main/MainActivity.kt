@@ -16,19 +16,20 @@ class MainActivity : AppCompatActivity() {
 
         _binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
-
+        /*
         viewModel.counterData.observe(this) { counterData ->
             binding.tvCounter.text = counterData.count.toString()
             binding.tvCounterTest.text = "Count: ${counterData.count}"
-        }
+        }*/
 
-        binding.btnPlus.setOnClickListener { viewModel.increment() }
+        /*  binding.btnPlus.setOnClickListener { viewModel.increment() }
         binding.btnMinus.setOnClickListener { viewModel.decrement() }
         binding.btnReset.setOnClickListener { viewModel.reset() }
-    }
+    }*/
 
-    override fun onDestroy() {
+        /* override fun onDestroy() {
         super.onDestroy()
         _binding = null
+    }*/
     }
 }
